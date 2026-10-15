@@ -1,0 +1,13 @@
+/family-fancy-matlab.pdf
+/family-fancy-matlab.png
+/family-surface-3d-matlab.pdf
+/family-surface-3d-matlab.png
+/family-surface-3d-matlab.fig
+/family-designed-preview.png
+/family-designed-preview.pdf
+/family-surface-3d-preview.png
+/family-surface-3d-preview.pdf
+*.asv
+*.m~
+__pycache__/
+.DS_Store
